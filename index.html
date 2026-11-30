@@ -6,8 +6,9 @@
   <meta name="theme-color" content="#f5f4f0">
   <meta name="description" content="dianZD 的个人网站">
   <title>dianZD</title>
-  <script type="module" crossorigin src="./assets/index-B1YKY02G.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BsmZMjru.css">
+  <link rel="icon" type="image/jpeg" href="./assets/site-icon-BVylU-tY.jpg">
+  <script type="module" crossorigin src="./assets/index-DH54i53n.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BcZLaN-q.css">
 </head>
 <body>
   <main id="story">
@@ -28,6 +29,7 @@
             </div>
             <a class="action-link" href="https://h-s.tech/" target="_blank" rel="noopener noreferrer">工作室官网</a>
             <a class="action-link" href="https://github.com/dian-ZD/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <button class="action-link" type="button" id="sponsor-toggle" aria-haspopup="dialog" aria-controls="sponsor-dialog">投喂</button>
           </div>
         </div>
       </div>
@@ -51,5 +53,13 @@
       <div id="project-orb" aria-hidden="true"><div class="orb-eyes"><i></i><i></i></div></div>
     </div>
   </main>
+  <dialog id="sponsor-dialog" aria-labelledby="sponsor-title">
+    <h2 id="sponsor-title">投喂</h2>
+    <form method="dialog"><button id="sponsor-close" type="submit" aria-label="关闭" autofocus>×</button></form>
+    <div class="sponsor-codes">
+      <figure><img id="sponsor-wechat" width="400" height="400" alt="" decoding="async"><figcaption>微信支付</figcaption></figure>
+      <figure><img id="sponsor-alipay" width="400" height="400" alt="" decoding="async"><figcaption>支付宝</figcaption></figure>
+    </div>
+  </dialog>
 </body>
 </html>
